@@ -1,0 +1,7 @@
+#### Changes up to Release 0.1.1 ####
+
+  * patch release to allow installing on more Windows platforms
+
+#### Changes up to Release 0.1.0 ####
+
+  * first revision
